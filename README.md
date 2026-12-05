@@ -72,8 +72,8 @@ Stock up and staff up ahead of the June-July peak season and around weekends. Us
 ---
 
 ## Author
-**Shibila Sherin M**
+**Alugonda Shruthik**
 Data Science | Data Analysis | Power BI | Python | Statistics | Machine Learning | NLP | Deep Learning | SQL
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/shibilasherinn)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/shibilasherinn/E-Commerce-Sales-Dashboard)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/alugonda-shruthik-456a60357/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/shruthik06/Retail-Sales-Forecasting/)
